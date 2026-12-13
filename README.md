@@ -159,3 +159,27 @@
     </td>
   </tr>
 </table>
+
+<!-- Contributor Card -->
+<table>
+  <tr>
+    <td align="center" width="150">
+      <a href="https://github.com/sauravkrsingh19">
+        <img src="https://github.com/sauravkrsingh19.png?size=160" width="105" height="105" alt="Saurav Kumar Singh" />
+      </a>
+      <br />
+      <a href="https://github.com/sauravkrsingh19">
+        <img src="https://img.shields.io/static/v1?label=&message=@sauravkrsingh19&color=0d1117&style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+      </a>
+    </td>
+    <td width="600">
+      <h3><a href="https://github.com/sauravkrsingh19">Saurav Kumar Singh</a></h3>
+      <img src="https://img.shields.io/badge/Contributor-238636?style=flat-square" alt="Contributor" />
+      <img src="https://img.shields.io/badge/OpenCode-'26-1f6feb?style=flat-square" alt="OpenCode" />
+      <br /><br />
+      <b>Stack:</b> <code>JavaScript</code> <code>TypeScript</code> <code>React</code>
+      <br />
+      <b>One-liner:</b> <i>"Learning open source one PR at a time."</i>
+    </td>
+  </tr>
+</table>
