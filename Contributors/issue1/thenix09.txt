@@ -1,0 +1,41 @@
+INTRODUCTION
+
+Name: Jatin
+GitHub Username: thenix09
+Favourite Game: Free Fire
+
+I am a second-year student at IIIT Allahabad. I am interested in programming, problem-solving and exploring new technologies.
+
+Game Development Experience: I have experience in programming and building projects, and I want to explore game development.
+
+What I am excited to learn: I want to learn how game mechanics, animations, physics and sound effects are implemented to make games more enjoyable.
+
+Fun Fact: Apart from gaming, I enjoy solving coding problems and learning new technologies.
+
+
+GAME JUICE ANALYSIS - FREE FIRE
+
+1. Headshot Feedback
+
+Whenever a player lands a headshot, red damage numbers appear on the screen. This makes the shot feel powerful and satisfying. It also motivates players to improve their aiming skills.
+
+2. Sound Effects
+
+The sounds of gunshots, footsteps and reloading make the game feel more realistic. These sounds also help players identify nearby enemies and react quickly, making the gameplay more exciting.
+
+3. Character Movement
+
+Running, jumping, crouching and moving during combat make the gameplay engaging. Responsive controls make movement feel smooth and allow players to react quickly during fights.
+
+4. Elimination Feedback
+
+Whenever a player eliminates an enemy, the game displays an elimination notification along with visual and audio feedback. This gives players a sense of achievement and makes every elimination feel rewarding.
+
+5. Booyah Victory Screen
+
+After winning a match, the game displays the BOOYAH victory screen with celebratory effects. It gives players a sense of accomplishment and makes all their efforts during the match feel worthwhile.
+
+
+CONCLUSION
+
+Free Fire uses sound effects, animations, responsive controls and instant feedback to make the gameplay satisfying. These small details make the game more enjoyable and keep players engaged.
