@@ -189,5 +189,28 @@
 
 
 
+<!-- Contributor Card -->
+<table>
+  <tr>
+    <td align="center" width="150">
+      <a href="https://github.com/anshulbhargava2608-maker">
+        <img src="https://github.com/anshulbhargava2608-maker.png?size=160" width="105" height="105" alt="<Your Name>" />
+      </a>
+      <br />
+      <a href="https://github.com/anshulbhargava2608-maker">
+        <img src="https://img.shields.io/badge/@anshulbhargava2608-maker-0d1117?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+      </a>
+    </td>
+    <td width="600">
+      <h3><a href="https://github.com/anshulbhargava2608-maker">Anshul Bhargava</a></h3>
+      <img src="https://img.shields.io/badge/Contributor-238636?style=flat-square" alt="Contributor" />
+      <img src="https://img.shields.io/badge/OpenCode-'26-1f6feb?style=flat-square" alt="OpenCode" />
+      <br /><br />
+      <b>Stack:</b> <code>CSS</code> <code>Java</code> <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
+      <br />
+      <b>One-liner:</b> <i>"Enjoying The Journey"</i>
+    </td>
+  </tr>
+</table>
 
       
