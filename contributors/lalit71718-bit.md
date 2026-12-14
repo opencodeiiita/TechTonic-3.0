@@ -7,10 +7,10 @@ Lalit Kumar Singh, 18
 [@lalit71718-bit](https://github.com/lalit71718-bit)
 
 ## Who is Your Tech Parent?
-[Manoj Kumar Mahato]
+Manoj Kumar Mahato
 
 ## Favorite Senior
-[Nisan Giri]
+Nisan Giri
 
 ## Interests
-[Coding, AI/ML, Leadership role, Tech events, Hackathons]
+Coding, AI/ML, Leadership role, Tech events, Hackathons
