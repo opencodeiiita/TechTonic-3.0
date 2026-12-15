@@ -1,0 +1,51 @@
+THE ULTIMATE BURGER BUILD — PROCESS NOTES
+GitHub username: yugkartik007
+Blender version used: 5.3.1
+
+========================================
+1. MY APPROACH
+========================================
+I planned the burger as a vertical stack, building it layer by layer from the plate up — exactly like assembling a real burger. I kept a running "stack height" cursor (z) in my head so every new ingredient sits on top of the previous one instead of floating or intersecting. Order from bottom: plate, bottom bun, patty, cheese, tomato slices, lettuce, top bun, then sesame seeds scattered on the dome last.
+
+Before modelling I decided the silhouette mattered more than tiny details: a burger reads as "burger" from the proportions — wide bun, slightly wider patty, cheese peeking out past the patty, lettuce sticking out further than everything. So each layer's radius was chosen deliberately: patty (1.08) slightly wider than buns (1.05), cheese cube (1.9 wide before drooping) so its corners hang past the patty, lettuce (1.18) the widest layer of all for that ruffled-overhang look.
+
+========================================
+2. MODELLING TECHNIQUES
+========================================
+- BOTTOM BUN: cylinder with a Bevel modifier (width 0.05, 5 segments) to round the top edge, plus 2-level Subdivision Surface to soften the whole shape.
+- PATTY: cylinder, then vertex-level jitter — I displaced each rim vertex using sine waves of different frequencies (sin(angle*9), cos(angle*7)) so the edge looks hand-formed and grilled rather than machine-perfect, plus tiny random Z noise on every vertex for surface irregularity.
+- CHEESE: this was the fun one. I started from a flattened, subdivided cube (Subsurf level 3) and then pulled down every vertex near the outer edges (d = max(|x|,|y|) > 0.7), with the droop proportional to distance — so the corners melt and drape over the patty naturally.
+- TOMATOES: three separate cylinders, each slightly offset from centre (not stacked in a perfect triangle) so the layer reads as casual slices, with beveled rims.
+- LETTUCE: a flat cylinder turned into a ruffled leaf — after subdivision I displaced rim vertices with sin(angle*11) scaled by how far from centre they are, creating the wavy frilly edge, plus a lower-frequency wave for overall undulation.
+- TOP BUN: UV sphere scaled down on Z (0.62) into a dome, then flattened the underside by clamping all vertices below a threshold to one height, so it sits cleanly on the stack.
+- SESAME SEEDS: 46 tiny UV spheres scattered on the dome using random polar coordinates. The key trick: I computed the dome's height at each (x,y) using h = sqrt(1 - r²) so every seed sits exactly ON the curved surface (with a tiny sink-in offset), and gave each one a random rotation so they don't look cloned.
+- GLOBAL: modifiers were applied non-destructively first and only applied (baked) when I needed to do vertex-level sculpting on top of them.
+
+========================================
+3. MATERIALS
+========================================
+8 materials total, all Principled BSDF with tuned Base Color + Roughness:
+- BunTop / BunBottom: warm golden brown (0.78, 0.47, 0.20) / slightly darker bottom, roughness ~0.55-0.6 for a matte baked look.
+- Patty: deep brown (0.24, 0.12, 0.06) with high roughness 0.85 — grilled, dry, meaty.
+- Cheese: bright saturated orange-yellow (0.95, 0.65, 0.10) with LOW roughness 0.35 — melted cheese should look glossy/wet.
+- Lettuce: fresh green (0.30, 0.62, 0.16), medium roughness.
+- Tomato: rich red skin (0.75, 0.12, 0.08), fairly low roughness 0.45 for a taut skin sheen.
+- Sesame: off-white cream (0.92, 0.86, 0.70).
+- Plate: near-white with low roughness 0.25 for a ceramic glaze.
+- Backdrop: dark neutral grey so the warm burger colours pop against it.
+
+The main contrast I engineered: anything "wet or fresh" (cheese, tomato skin, plate) got low roughness for specular highlights, anything "dry or baked" (buns, patty) got high roughness. That difference in how light responds is what separates a believable burger from a toy one.
+
+========================================
+4. LIGHTING & PRESENTATION
+========================================
+Three-point Cycles lighting: a large warm key light front-right (1200W), a softer fill from the left (400W) to lift the shadows, and a rim light from behind (500W) to separate the dome's silhouette from the dark backdrop. Camera is a 3/4 high angle so all the layers are visible at once — the whole point of a burger shot is reading the stack.
+
+Rendered in Cycles, 48 samples with denoising, 960x720.
+
+========================================
+5. WHAT I'D IMPROVE NEXT TIME
+========================================
+- Procedural texture for the bun (sesame-speckled noise bump) instead of flat colour.
+- SSS (subsurface scattering) on the tomato and cheese for that translucent food glow.
+- A mesh-level drip of sauce coming over the patty edge — I ran out of time budget for a fluid-style drip, though the cheese droop already sells some of that.
