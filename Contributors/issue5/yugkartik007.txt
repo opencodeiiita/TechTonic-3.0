@@ -1,0 +1,68 @@
+Game: Subway Surfers
+Question investigated: how does it teach you to play WITHOUT a single tutorial screen?
+
+========================================
+THE SETUP
+========================================
+Subway Surfers has no instruction manual, no popup, no "swipe here" lesson. You install it, tap once, and you're running. Yet by the end of your very first run you already know how to jump, roll, dodge left/right, use the hoverboard and read danger. That's not luck — the game engineers that. Here's what I found when I played like a detective instead of a player.
+
+========================================
+1. LEVEL DESIGN — THE EMPTY FIRST 100 METERS 🗺️
+========================================
+Every run starts with a stretch of track that is almost completely empty: no trains, no barriers, just flat ground and one line of coins. This is a safe sandbox on purpose.
+
+- Your first swipe left/right happens because a COIN is placed off your lane, not because a text box told you to swipe. The coin trail is the teacher.
+- The first low barrier appears only after you've already been running for a while — and it's alone, not in a combo. One mechanic at a time.
+- Coins are placed in arcs over jump barriers and low under roll barriers. The path of the coins literally draws the answer: see coins going up? Jump. Coins going under? Roll. I realised I never once thought "how do I dodge a low barrier" — I just followed the coins and the roll happened.
+
+Layout IS the tutorial. The level layout asks the question, the coin trail draws the answer.
+
+========================================
+2. VISUAL CUES — COLOUR AND SHAPE TALK 👀
+========================================
+Subway Surfers communicates everything through look, never text:
+
+- DANGER is consistently tall, dark and blocky — oncoming trains are the biggest, darkest objects on screen and your eyes learn "big dark = death" within one run.
+- SAFE/REWARD is always bright: coins (gold), powerups (colourful, spinning, glowing). Spinning + glowing is universally readable as "touch me".
+- The half-height barriers vs full barriers look different in shape — small ones you can roll under, tall ones you must jump. You never read a sign; you just pattern-match shapes.
+- The magnet powerup visibly pulls nearby coins in a swirl the moment you grab it — the effect itself demonstrates what the item does. Show, don't explain.
+
+By my second or third run I was dodging reactively off silhouette alone — I understood the language without ever being taught the words.
+
+========================================
+3. LEARNING THROUGH EXPERIMENTATION — MISTAKES ARE CHEAP 🧪
+========================================
+- Early on, crashing costs almost nothing: one tap and you're back at the start of a fresh empty track. Because failure is fast and cheap, you're free to experiment. I tried swiping down mid-air, double jumping, jumping into trains — the game just lets you fail, and every failure is information.
+- The guard only chases you after a stumble — which means the game's "warning state" is itself a teaching system: it shows you consequences exist, but gives you a second chance to apply the lesson.
+- Nothing is ever hidden behind a skill gate. New items (hoverboard, jetpack, super sneakers) just appear on the track. The first time I grabbed a jetpack I had no idea what it did — and the game taught me by letting me experience it with zero risk while flying above the map.
+
+The game never scolds experimentation — it rewards it with spectacle. That's why players keep trying things.
+
+========================================
+4. INCREASING DIFFICULTY — SPEED IS THE ONLY TEACHER 📈
+========================================
+The obstacle set barely changes across the whole game. What changes is SPEED.
+
+- Minutes into a run, the world scrolls faster, obstacles get denser, and combos (jump → roll → lane-switch) start chaining together — mechanics you learned one at a time now arrive blended, which is exactly how difficulty should compound.
+- New obstacle types are introduced one at a time, early in a run when you're slow, never in the middle of a chaotic fast section. The game always teaches you a thing at the speed where learning it is possible.
+- Does it feel fair? Yes, mostly — because every death is traceable: you can always point at the exact mistake you made. Random feeling deaths are rare, and "I could have dodged that" is the feeling that produces "one more run".
+
+One mechanic at a time when slow, all of them at once when fast — that's the whole difficulty curve, and it's brilliant.
+
+========================================
+5. PLAYER EXPERIENCE — WHEN DID I LEARN? 🎮
+========================================
+The moment I realised I'd been taught: my first run with the sound OFF. I still dodged everything fine. I had learned the entire game through level layout, shapes and rhythm — no text, no sound cues needed, no tutorial.
+
+What the game does exceptionally well:
+- Respects your time — the loop from crash to next run is 2 seconds, so every experiment costs almost nothing.
+- Teaches by curiosity (coins) instead of obligation (checklists).
+
+What could be taught better:
+- The scoring system is genuinely opaque — multipliers, mission bonuses, event tokens. I've played for years and still couldn't tell you exactly how the score is computed. Everything about MOVEMENT is taught wordlessly, but everything about PROGRESSION is hidden behind menus.
+- The monthly city updates change obstacle skins, and sometimes a new skin is visually ambiguous (is that tall thing jumpable?). A few frames of inconsistency in the visual language — a small price for everything else it gets right.
+
+========================================
+BOTTOM LINE
+========================================
+Subway Surfers proves a tutorial is just the game talking. If the level itself talks — coins that draw paths, shapes that mean danger, a speed ramp that introduces mechanics when you can absorb them — the player learns without ever knowing they were in a classroom. The best tutorial is the one you never notice.
