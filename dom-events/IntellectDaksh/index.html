@@ -1,0 +1,54 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Keyboard Event Visualizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="top">
+      <h1>Keyboard Event Visualizer</h1>
+      <p>Press any key to inspect <code>event.key</code>, <code>event.code</code>, and modifier states in real time.</p>
+    </header>
+
+    <section class="stage" aria-live="polite">
+      <div id="keycap" class="keycap">
+        <span id="key-label">Press any key</span>
+      </div>
+      <div class="mods">
+        <span id="mod-ctrl" class="mod">Ctrl</span>
+        <span id="mod-shift" class="mod">Shift</span>
+        <span id="mod-alt" class="mod">Alt</span>
+        <span id="mod-meta" class="mod">Meta</span>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <span class="label">event.key</span>
+        <strong id="val-key">-</strong>
+      </div>
+      <div class="card">
+        <span class="label">event.code</span>
+        <strong id="val-code">-</strong>
+      </div>
+      <div class="card">
+        <span class="label">event.location</span>
+        <strong id="val-loc">-</strong>
+      </div>
+      <div class="card">
+        <span class="label">repeat</span>
+        <strong id="val-repeat">false</strong>
+      </div>
+    </section>
+
+    <section class="history-wrap">
+      <h2>Recent Keys</h2>
+      <ul id="history" class="history"></ul>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
