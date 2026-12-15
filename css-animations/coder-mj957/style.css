@@ -1,0 +1,275 @@
+
+/* ==========================================
+   CYBER EMERALD | Pure CSS Kinetic Loader
+========================================== */
+
+:root {
+    --emerald: #00ff9c;
+    --lime: #39ff14;
+    --mint: #b7ffe1;
+    --dark: #080d0b;
+    --text: #d5ffeb;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+    isolation: isolate;
+    background: radial-gradient(
+        circle at 50% 45%,
+        #10291e 0%,
+        #0a1510 42%,
+        #030705 100%
+    );
+    font-family: 'Segoe UI', sans-serif;
+    color: var(--text);
+}
+
+/* Background particles */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-image:
+        radial-gradient(2px 2px at 15% 20%, var(--mint) 90%, transparent),
+        radial-gradient(2px 2px at 75% 15%, var(--emerald) 90%, transparent),
+        radial-gradient(1px 1px at 85% 65%, white 90%, transparent),
+        radial-gradient(2px 2px at 25% 80%, var(--lime) 90%, transparent),
+        radial-gradient(1px 1px at 55% 45%, var(--mint) 90%, transparent),
+        radial-gradient(2px 2px at 90% 90%, var(--emerald) 90%, transparent);
+    background-size: 300px 300px;
+    opacity: 0.4;
+    animation: stars 5s ease-in-out infinite alternate;
+}
+
+/* Main Layout */
+.scene {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 35px;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+/* Loader */
+.loader {
+    position: relative;
+    width: 270px;
+    height: 270px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    filter: drop-shadow(0 0 18px rgba(0, 255, 156, 0.18));
+}
+
+/* Orbital Rings */
+.orbit {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border: 2px solid rgba(0, 255, 156, 0.45);
+    border-radius: 50%;
+    box-shadow:
+        0 0 15px rgba(0, 255, 156, 0.12),
+        inset 0 0 12px rgba(0, 255, 156, 0.06);
+}
+
+.orbit-one {
+    animation: rotate 6s linear infinite;
+}
+
+.orbit-two {
+    width: 75%;
+    height: 75%;
+    border-color: rgba(57, 255, 20, 0.65);
+    box-shadow: 0 0 20px rgba(57, 255, 20, 0.15);
+    animation: rotate-reverse 4s linear infinite;
+}
+
+.orbit-three {
+    width: 52%;
+    height: 52%;
+    border-color: rgba(183, 255, 225, 0.7);
+    box-shadow: 0 0 20px rgba(0, 255, 156, 0.2);
+    animation: rotate 3s linear infinite;
+}
+
+/* Orbiting Particles */
+.planet {
+    position: absolute;
+    top: -8px;
+    left: 50%;
+    width: 16px;
+    height: 16px;
+    transform: translateX(-50%);
+    border-radius: 50%;
+    background: var(--emerald);
+    box-shadow:
+        0 0 10px var(--emerald),
+        0 0 25px var(--emerald),
+        0 0 45px rgba(0, 255, 156, 0.65);
+}
+
+.orbit-two .planet {
+    background: var(--lime);
+    box-shadow:
+        0 0 12px var(--lime),
+        0 0 30px var(--lime),
+        0 0 45px rgba(57, 255, 20, 0.65);
+}
+
+.orbit-three .planet {
+    background: var(--mint);
+    box-shadow:
+        0 0 12px var(--mint),
+        0 0 30px var(--emerald),
+        0 0 45px rgba(183, 255, 225, 0.7);
+}
+
+/* Central Energy Core */
+.core {
+    width: 62px;
+    height: 62px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: rgba(0, 255, 156, 0.18);
+    box-shadow:
+        0 0 20px var(--emerald),
+        0 0 45px rgba(0, 255, 156, 0.65),
+        0 0 80px rgba(0, 255, 156, 0.3);
+    animation: pulse 2s ease-in-out infinite;
+}
+
+.core-inner {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #ffffff;
+    box-shadow:
+        0 0 15px white,
+        0 0 30px var(--mint),
+        0 0 55px var(--emerald);
+}
+
+/* Loading Text */
+.loading-text {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 6px;
+    color: var(--text);
+    text-shadow: 0 0 15px rgba(0, 255, 156, 0.6);
+}
+
+.dots {
+    display: flex;
+    gap: 4px;
+}
+
+.dots span {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--emerald);
+    box-shadow: 0 0 10px var(--emerald);
+    animation: blink 1.2s ease-in-out infinite;
+}
+
+.dots span:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.dots span:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+.subtitle {
+    margin-top: -20px;
+    font-size: 13px;
+    letter-spacing: 2.5px;
+    color: #80bda0;
+}
+
+/* Animations */
+@keyframes rotate {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes rotate-reverse {
+    from {
+        transform: rotate(360deg);
+    }
+    to {
+        transform: rotate(0deg);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(0.85);
+        opacity: 0.7;
+    }
+    50% {
+        transform: scale(1.15);
+        opacity: 1;
+    }
+}
+
+@keyframes blink {
+    0%, 100% {
+        opacity: 0.2;
+        transform: translateY(0);
+    }
+    50% {
+        opacity: 1;
+        transform: translateY(-3px);
+    }
+}
+
+@keyframes stars {
+    from { opacity: 0.2; }
+    to { opacity: 0.6; }
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .loader {
+        width: 230px;
+        height: 230px;
+    }
+
+    .loading-text {
+        font-size: 12px;
+        letter-spacing: 4px;
+    }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}
