@@ -1,0 +1,177 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at 50% 40%, #0d1b2a 0%, #050a12 75%);
+  font-family: "Segoe UI", system-ui, sans-serif;
+  overflow: hidden;
+}
+
+.stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2.5rem;
+}
+
+/* ---------- beacon ---------- */
+
+.beacon {
+  position: relative;
+  width: 220px;
+  height: 220px;
+  display: grid;
+  place-items: center;
+}
+
+/* sonar rings: scale + fade, staggered */
+.ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid rgba(56, 189, 248, 0.55);
+  opacity: 0;
+  animation: sonar 3s cubic-bezier(0.22, 0.61, 0.36, 1) infinite;
+  will-change: transform, opacity;
+}
+
+.ring-2 {
+  animation-delay: 1s;
+  border-color: rgba(129, 140, 248, 0.45);
+}
+
+.ring-3 {
+  animation-delay: 2s;
+  border-color: rgba(244, 114, 182, 0.4);
+}
+
+@keyframes sonar {
+  0% {
+    transform: scale(0.25);
+    opacity: 0.9;
+  }
+  70% {
+    opacity: 0.25;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 0;
+  }
+}
+
+/* rotating dashed halo */
+.halo {
+  position: absolute;
+  inset: 18px;
+  border-radius: 50%;
+  border: 3px dashed rgba(148, 163, 184, 0.35);
+  animation: spin 9s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* breathing core */
+.core {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #7dd3fc 0%, #0284c7 55%, #0c4a6e 100%);
+  box-shadow:
+    0 0 24px rgba(56, 189, 248, 0.65),
+    0 0 60px rgba(56, 189, 248, 0.3);
+  animation: breathe 1.8s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+}
+
+@keyframes breathe {
+  0%,
+  100% {
+    transform: scale(0.85);
+  }
+  50% {
+    transform: scale(1.15);
+  }
+}
+
+/* satellites on a tilted orbit path */
+.satellite {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #fbbf24;
+  box-shadow: 0 0 12px rgba(251, 191, 36, 0.8);
+  offset-path: path("M 110 14 A 96 96 0 1 1 109.9 14");
+  offset-rotate: 0deg;
+  animation: orbit 4s linear infinite;
+}
+
+.satellite-b {
+  background: #34d399;
+  box-shadow: 0 0 12px rgba(52, 211, 153, 0.8);
+  animation-delay: -2s;
+}
+
+@keyframes orbit {
+  from {
+    offset-distance: 0%;
+  }
+  to {
+    offset-distance: 100%;
+  }
+}
+
+/* ---------- caption ---------- */
+
+.caption {
+  color: #94a3b8;
+  font-size: 0.85rem;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+}
+
+.wave {
+  display: inline-block;
+  animation: wave 1.2s ease-in-out infinite;
+}
+
+.wave-2 {
+  animation-delay: 0.2s;
+}
+
+.wave-3 {
+  animation-delay: 0.4s;
+}
+
+@keyframes wave {
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.4;
+  }
+  50% {
+    transform: translateY(-4px);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ring,
+  .halo,
+  .core,
+  .satellite,
+  .wave {
+    animation: none;
+  }
+}
