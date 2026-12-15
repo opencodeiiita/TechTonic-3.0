@@ -1,0 +1,49 @@
+Hi, I'm Yug Singh.
+
+My favourite games: Subway Surfers (obviously, that's what this analysis is about), and I also mess around with Minecraft sometimes. I have never actually tried making a game before — TechTonic is my first step into gamedev, and honestly the Blender and game design quests are what I'm most excited to learn. Fun fact about me: my hobbies are watching YouTube, listening to music and sleeping, and I'm trying to build the same consistency and discipline that Striver has (long way to go, but I'll get there).
+
+========================================
+THE SECRET SAUCE: SUBWAY SURFERS
+========================================
+
+I picked Subway Surfers because I've dumped an embarrassing number of hours into it on my phone. On the surface it's just "swipe and dodge", but the reason it's so hard to put down is juice. Here are 5 examples I found:
+
+----------------------------------------
+1. THE COIN COLLECT "PING" (Little Rewards + Sound Goodies)
+----------------------------------------
+What happens: every coin you touch gets sucked towards the player slightly before it's collected, plays a bright rising "ping" sound, and the coin counter in the top corner does a tiny pop/scale bounce when it updates. Collect a long chain and the pings rise in pitch one after another.
+
+Why it feels satisfying: the coin doesn't just disappear — it gets "pulled in", so the game confirms YOUR action (the swipe that lined you up with the coin) at the exact moment it happens. The rising pitch of chain-collected pings works like a musical combo meter: your brain literally wants to hear the next note, so you keep the run alive. The counter pop is instant visual feedback that you gained something.
+
+----------------------------------------
+2. THE STUMBLE / GUARD GRAB (Instant Feedback + Movement)
+----------------------------------------
+What happens: hit a train side-on and you don't die — you stumble, the inspector and his dog lunge at you from behind, the camera shakes a little, and the screen edge flashes. One more hit in the next few seconds and you're caught.
+
+Why it feels satisfying: instead of punishing a mistake with instant death (which mobile players would hate), the game converts it into TENSION — a chasing guard right on your heels, a shaky camera, a warning flash. Your heart rate goes up, and when you survive the next few seconds, the relief feels earned. It's the same "one HP left" trick fighting games use, and it makes even mistakes feel exciting.
+
+----------------------------------------
+3. THE HOVERBOARD (Movement + Little Rewards)
+----------------------------------------
+What happens: double-tap to activate a hoverboard — there's a flash/burst effect under your feet, the character's run animation swaps to a surfing pose, and for 30 seconds you get one free crash (the board shatters instead of you).
+
+Why it feels satisfying: the activation burst is a tiny celebration for using something you earned, and the board changes how your character MOVES — which is the most direct way to make a power-up feel real. The "free crash" also changes your psychology: for 30 seconds you play braver and faster, so the item literally changes how the game feels, not just how it looks.
+
+----------------------------------------
+4. THE JETPACK ESCAPE (Visual Magic + Rewards)
+----------------------------------------
+What happens: grab the jetpack pickup and the camera lifts you ABOVE the entire map — the chase, the trains, everything — while you fly up a trail of coins in the sky with a whoosh sound and flames under you.
+
+Why it feels satisfying: it breaks the game's own rules as a reward. The whole run you're squeezed between three lanes of trains, and the jetpack suddenly says "none of that applies to you now". The vertical camera lift does a lot of work: physically rising above the level reads as "winning" even before the coins start pouring in. Contrast is the sauce — a reward feels as big as how different it makes the normal state feel.
+
+----------------------------------------
+5. THE CRASH SLOW-DOWN (Instant Feedback)
+----------------------------------------
+What happens: when you finally crash, the game doesn't cut to the game-over screen — the character ragdolls/slows down, the camera eases in, the music stops, and THEN the results screen slides up with your score counting up.
+
+Why it feels satisfying: a sudden cut would feel like the game slammed a door in your face. The slow-down gives the death a tiny moment of respect — your brain gets to register "that was my run ending" — and the score counting up on the results screen gives every run, even a bad one, a closing reward. Even failure is juiced, which is exactly why it never feels bad enough to make you close the app.
+
+----------------------------------------
+THE PATTERN I NOTICED
+----------------------------------------
+All 5 examples do the same two things: they confirm your input instantly (sound + animation on the exact frame it happens), and they turn plain information (coin +1, mistake, power-up) into a feeling (pop, tension, celebration). Juice is basically the game talking back to you constantly so your brain never feels ignored.
