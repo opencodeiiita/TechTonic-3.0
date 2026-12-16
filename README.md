@@ -667,3 +667,27 @@
     </td>
   </tr>
 </table>
+
+<!-- Contributor Card -->
+<table>
+  <tr>
+    <td align="center" width="150">
+      <a href="https://github.com/Ramandeep-15">
+        <img src="https://github.com/Ramandeep-15.png?size=160" width="105" height="105" alt="Raman Deep Kaur" />
+      </a>
+      <br />
+      <a href="https://github.com/Ramandeep-15">
+        <img src="https://img.shields.io/badge/@Ramandeep--15-0d1117?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+      </a>
+    </td>
+    <td width="600">
+      <h3><a href="https://github.com/Ramandeep-15">Raman Deep Kaur</a></h3>
+      <img src="https://img.shields.io/badge/Contributor-238636?style=flat-square" alt="Contributor" />
+      <img src="https://img.shields.io/badge/OpenCode-'26-1f6feb?style=flat-square" alt="OpenCode" />
+      <br /><br />
+      <b>Stack:</b> <code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>SQL</code> <code>C++</code> 
+      <br />
+      <b>One-liner:</b> <i>"If you can't see others hurt then why hurt yourself!  Don't stop BELIEVING IN YOURSELF"</i>
+    </td>
+  </tr>
+</table>
