@@ -109,22 +109,22 @@
 <table>
   <tr>
     <td align="center" width="150">
-      <a href="https://github.com/<your-github-username>">
-        <img src="https://github.com/<your-github-username>.png?size=160" width="105" height="105" alt="<Your Name>" />
+      <a href="https://github.com/vishvendrasingh-maker">
+        <img src="https://github.com/vishvendrasingh-maker.png?size=160" width="105" height="105" alt="Vishvendra singh" />
       </a>
       <br />
-      <a href="https://github.com/<your-github-username>">
-        <img src="https://img.shields.io/static/v1?label=&message=@<your-github-username>&color=0d1117&style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+      <a href="https://github.com/vishvendrasingh-maker">
+        <img src="https://img.shields.io/static/v1?label=&message=@vishvendrasingh-maker&color=0d1117&style=flat-square&logo=github&logoColor=white" alt="GitHub" />
       </a>
     </td>
     <td width="600">
-      <h3><a href="https://github.com/<your-github-username>">Your Name</a></h3>
-      <img src="https://img.shields.io/static/v1?label=&message=@<your-github-username>&color=0d1117&style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+      <h3><a href="https://github.com/vishvendrasingh-maker">Vishvendra singh</a></h3>
+      <img src="https://img.shields.io/static/v1?label=&message=@vishvendrasingh-maker&color=0d1117&style=flat-square&logo=github&logoColor=white" alt="GitHub" />
       <img src="https://img.shields.io/badge/OpenCode-'26-1f6feb?style=flat-square" alt="OpenCode" />
       <br /><br />
       <b>Stack:</b> <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
       <br />
-      <b>One-liner:</b> <i>"Drop your favorite quote, bio, or dev hot take here."</i>
+      <b>One-liner:</b> <i>"Keep doing Hard work and let the result shine it."</i>
     </td>
   </tr>
 </table>
