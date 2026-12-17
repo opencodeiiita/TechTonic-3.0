@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Keypress Inspector</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Keypress Inspector</h1>
+    <p class="subtitle">Press any key on your keyboard to see its event details.</p>
+
+    <section class="main-key-card" id="keyCard">
+      <span class="label">event.key</span>
+      <div class="key-display" id="keyDisplay">–</div>
+      <div class="code-row">
+        <span class="label">event.code:</span>
+        <code id="codeDisplay">–</code>
+      </div>
+    </section>
+
+    <section class="modifiers">
+      <div class="mod-badge" id="modShift">Shift</div>
+      <div class="mod-badge" id="modControl">Control</div>
+      <div class="mod-badge" id="modAlt">Alt</div>
+      <div class="mod-badge" id="modMeta">Meta</div>
+    </section>
+
+    <section class="history-section">
+      <span class="label">Recent Keys (Last 5)</span>
+      <div class="history-strip" id="historyStrip">
+        <span class="empty-note">No keys pressed yet</span>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
