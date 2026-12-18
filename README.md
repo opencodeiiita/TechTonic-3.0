@@ -159,3 +159,32 @@
     </td>
   </tr>
 </table>
+
+<!-- Contributor Card -->
+<table>
+  <tr>
+    <td align="center" width="150">
+      <a href="https://github.com/vishvendrasingh-maker">
+        <img src="https://github.com/vishvendrasingh-maker.png?size=160" width="105" height="105" alt="Vishvendra singh" />
+      </a>
+      <br />
+      <a href="https://github.com/vishvendrasingh-maker">
+        <img src="https://img.shields.io/static/v1?label=&message=@vishvendrasingh-maker&color=0d1117&style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+      </a>
+    </td>
+    <td width="600">
+      <h3><a href="https://github.com/vishvendrasingh-maker">Vishvendra singh</a></h3>
+      <img src="https://img.shields.io/static/v1?label=&message=@vishvendrasingh-maker&color=0d1117&style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+      <img src="https://img.shields.io/badge/OpenCode-'26-1f6feb?style=flat-square" alt="OpenCode" />
+      <br /><br />
+      <b>Stack:</b> <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
+      <br />
+      <b>One-liner:</b> <i>"You have a right to perform your prescribed duties, but you are not entitled to the fruits of your actions. Never consider yourself to be the cause of the results of your activities, nor be attached to inaction."</i>
+    </td>
+  </tr>
+</table>
+```
+
+</details>
+
+<br />
