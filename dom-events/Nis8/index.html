@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keyboard Event Visualizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Keyboard Event Visualizer</h1>
+
+    <section class="keycap" id="keycap" aria-live="polite">
+      <span class="key" id="key">Press any key</span>
+    </section>
+
+    <dl class="meta">
+      <div><dt>event.key</dt><dd id="keyValue">-</dd></div>
+      <div><dt>event.code</dt><dd id="codeValue">-</dd></div>
+    </dl>
+
+    <section class="mods" aria-label="Modifier keys">
+      <span class="mod" data-mod="shift">Shift</span>
+      <span class="mod" data-mod="control">Ctrl</span>
+      <span class="mod" data-mod="alt">Alt</span>
+      <span class="mod" data-mod="meta">Meta</span>
+    </section>
+
+    <section>
+      <h2>History</h2>
+      <ol class="history" id="history"><li class="empty">Nothing yet</li></ol>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
