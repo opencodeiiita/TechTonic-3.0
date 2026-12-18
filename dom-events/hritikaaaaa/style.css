@@ -1,0 +1,135 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #111318;
+  color: #e6e9ef;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.container {
+  width: 100%;
+  max-width: 480px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 1.75rem;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  color: #8b949e;
+  font-size: 0.95rem;
+  margin-bottom: 24px;
+}
+
+.main-key-card {
+  background-color: #1b1f27;
+  border: 2px solid #2d333b;
+  border-radius: 14px;
+  padding: 32px 24px;
+  margin-bottom: 20px;
+  transition: transform 0.08s ease, border-color 0.08s ease, box-shadow 0.08s ease;
+}
+
+.main-key-card.pressed {
+  transform: scale(0.97) translateY(2px);
+  border-color: #58a6ff;
+  box-shadow: 0 0 18px rgba(88, 166, 255, 0.25);
+}
+
+.label {
+  display: block;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #8b949e;
+}
+
+.key-display {
+  font-size: 3rem;
+  font-weight: 700;
+  margin: 12px 0;
+  min-height: 3.6rem;
+  color: #ffffff;
+}
+
+.code-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #111318;
+  padding: 6px 12px;
+  border-radius: 8px;
+}
+
+.code-row code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.95rem;
+  color: #79c0ff;
+}
+
+.modifiers {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.mod-badge {
+  background-color: #1b1f27;
+  border: 1px solid #2d333b;
+  border-radius: 8px;
+  padding: 10px 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #8b949e;
+  transition: background-color 0.08s ease, color 0.08s ease, border-color 0.08s ease;
+}
+
+.mod-badge.active {
+  background-color: #1f6feb;
+  border-color: #58a6ff;
+  color: #ffffff;
+}
+
+.history-section {
+  background-color: #1b1f27;
+  border: 1px solid #2d333b;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.history-strip {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+  min-height: 34px;
+  align-items: center;
+}
+
+.history-pill {
+  background-color: #262c36;
+  border: 1px solid #3c4452;
+  border-radius: 6px;
+  padding: 5px 10px;
+  font-size: 0.85rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  color: #e6e9ef;
+}
+
+.empty-note {
+  color: #6e7681;
+  font-size: 0.85rem;
+}
