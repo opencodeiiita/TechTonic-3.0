@@ -1,0 +1,171 @@
+:root {
+  --wall: #f3c14b;
+  --frame: #1f3a4d;
+  --ball: #e4572e;
+  --ball-light: #ff8a5f;
+  --shadow: #c8962a;
+  --size: 44px;
+  --string: 150px;
+  --beat: 1.3s;
+
+  /* A pendulum slows down as it rises and speeds up as it falls. */
+  --rise: cubic-bezier(0.2, 0.7, 0.45, 1);
+  --fall: cubic-bezier(0.55, 0, 0.8, 0.3);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: var(--wall);
+  overflow: hidden;
+}
+
+.cradle,
+.floor {
+  display: flex;
+  justify-content: center;
+}
+
+/* The bar that every string hangs from. */
+.cradle {
+  border-top: 8px solid var(--frame);
+  border-radius: 4px;
+}
+
+/* Each pendulum pivots at the bar. Its string and ball are drawn inside it,
+   so one rotate() moves both together. */
+.pendulum {
+  position: relative;
+  width: var(--size);
+  height: calc(var(--string) + var(--size));
+  transform-origin: top center;
+}
+
+.pendulum::before {
+  content: "";
+  position: absolute;
+  left: calc(50% - 1px);
+  width: 2px;
+  height: var(--string);
+  background: var(--frame);
+}
+
+.pendulum::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  width: var(--size);
+  height: var(--size);
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, var(--ball-light), var(--ball) 60%);
+}
+
+.floor {
+  margin-top: 28px;
+}
+
+.shadow {
+  width: var(--size);
+  height: 8px;
+  border-radius: 50%;
+  background: var(--shadow);
+}
+
+.pendulum-first {
+  animation: swing-first var(--beat) infinite;
+}
+
+.pendulum-last {
+  animation: swing-last var(--beat) infinite;
+}
+
+.shadow-first {
+  animation: shadow-first var(--beat) infinite;
+}
+
+.shadow-last {
+  animation: shadow-last var(--beat) infinite;
+}
+
+/* First half of the beat: the left ball swings out and comes back.
+   Second half: it rests while the right ball does the same. */
+@keyframes swing-first {
+  0% {
+    transform: rotate(0deg);
+    animation-timing-function: var(--rise);
+  }
+  25% {
+    transform: rotate(38deg);
+    animation-timing-function: var(--fall);
+  }
+  50%,
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes swing-last {
+  0%,
+  50% {
+    transform: rotate(0deg);
+    animation-timing-function: var(--rise);
+  }
+  75% {
+    transform: rotate(-38deg);
+    animation-timing-function: var(--fall);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+/* The shadows follow the balls and fade as the balls get higher. */
+@keyframes shadow-first {
+  0% {
+    transform: translateX(0);
+    opacity: 1;
+    animation-timing-function: var(--rise);
+  }
+  25% {
+    transform: translateX(-106px) scaleX(0.7);
+    opacity: 0.35;
+    animation-timing-function: var(--fall);
+  }
+  50%,
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes shadow-last {
+  0%,
+  50% {
+    transform: translateX(0);
+    opacity: 1;
+    animation-timing-function: var(--rise);
+  }
+  75% {
+    transform: translateX(106px) scaleX(0.7);
+    opacity: 0.35;
+    animation-timing-function: var(--fall);
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Much slower for visitors who ask for less motion. */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --beat: 6s;
+  }
+}

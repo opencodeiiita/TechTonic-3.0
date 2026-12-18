@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Keyboard Event Visualizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="panel">
+    <h1>Press any key</h1>
+
+    <div class="keycap" id="keycap">
+      <span id="key-label">...</span>
+    </div>
+
+    <dl class="meta">
+      <div>
+        <dt>event.key</dt>
+        <dd id="key-value">-</dd>
+      </div>
+      <div>
+        <dt>event.code</dt>
+        <dd id="code-value">-</dd>
+      </div>
+    </dl>
+
+    <ul class="modifiers" aria-label="Modifier keys">
+      <li data-mod="Shift">Shift</li>
+      <li data-mod="Control">Ctrl</li>
+      <li data-mod="Alt">Alt</li>
+      <li data-mod="Meta">Meta</li>
+    </ul>
+
+    <section>
+      <h2>History</h2>
+      <ol class="history" id="history"></ol>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

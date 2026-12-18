@@ -1,0 +1,93 @@
+:root {
+  --bg: #130f2a;
+  --ink: #c9c2ee;
+  --a: #ff7a59;
+  --b: #7c5cff;
+  --c: #3de0c8;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #f1edfc;
+    --ink: #4a3f85;
+    --a: #f0502a;
+    --b: #5a3df0;
+    --c: #0fb39b;
+  }
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--bg);
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 2.2rem;
+  font-family: "Iowan Old Style", Georgia, serif;
+  overflow: hidden;
+}
+
+.field {
+  --u: min(72vmin, 460px);
+  position: relative;
+  width: var(--u);
+  height: var(--u);
+  animation: turn 40s linear infinite;
+}
+
+.field i {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: calc(var(--u) / 34);
+  height: calc(var(--u) / 34);
+  margin: calc(var(--u) / -68) 0 0 calc(var(--u) / -68);
+  border-radius: 50%;
+  background: var(--a);
+  transform: rotate(calc(var(--i) * 137.5deg))
+             translateX(calc(var(--i) * var(--u) / 150))
+             scale(.25);
+  animation: pulse 5s ease-in-out infinite, tint 10s linear infinite;
+  animation-delay: calc(var(--i) * -0.07s), calc(var(--i) * -0.14s);
+}
+
+@keyframes pulse {
+  50% {
+    transform: rotate(calc(var(--i) * 137.5deg))
+               translateX(calc(var(--i) * var(--u) / 150))
+               scale(1.5);
+  }
+}
+
+@keyframes tint {
+  0%, 100% { background: var(--a); }
+  33%      { background: var(--b); }
+  66%      { background: var(--c); }
+}
+
+@keyframes turn {
+  to { transform: rotate(360deg); }
+}
+
+p {
+  margin: 0;
+  color: var(--ink);
+  font-style: italic;
+  font-size: 1.05rem;
+  letter-spacing: .04em;
+  animation: breathe 5s ease-in-out infinite;
+}
+
+@keyframes breathe {
+  50% { opacity: .35; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .field { animation-duration: 160s; }
+  .field i { animation-duration: 20s, 40s; }
+  p { animation: none; }
+}

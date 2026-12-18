@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Keyboard Event Inspector</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="inspector">
+    <h1>Keyboard event inspector</h1>
+    <p class="hint">Press any key. Hold Shift, Control, Alt or Meta to see them light up.</p>
+
+    <section class="display" aria-live="off">
+      <div class="readout">
+        <span class="readout-label">event.key</span>
+        <output id="key-value" class="readout-value">&ndash;</output>
+      </div>
+      <div class="readout">
+        <span class="readout-label">event.code</span>
+        <output id="code-value" class="readout-value">&ndash;</output>
+      </div>
+      <div class="readout">
+        <span class="readout-label">state</span>
+        <output id="state-value" class="readout-value">idle</output>
+      </div>
+    </section>
+
+    <section aria-labelledby="mods-title">
+      <h2 id="mods-title">Modifiers</h2>
+      <ul class="modifiers">
+        <li class="mod" data-mod="Shift">Shift</li>
+        <li class="mod" data-mod="Control">Control</li>
+        <li class="mod" data-mod="Alt">Alt</li>
+        <li class="mod" data-mod="Meta">Meta</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="history-title">
+      <h2 id="history-title">History (last 5, newest first)</h2>
+      <ol id="history" class="history">
+        <li class="history-empty">No keys yet</li>
+      </ol>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

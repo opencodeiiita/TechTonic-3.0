@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WD-03: Real-Time Keyboard Event Visualizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Keyboard Event Visualizer</h1>
+      <p class="subtitle">Press any key to inspect its metadata</p>
+    </header>
+
+    <!-- Modifier Keys Indicator -->
+    <section class="modifiers" aria-label="Modifier Keys">
+      <div class="modifier-badge" id="mod-shift">Shift</div>
+      <div class="modifier-badge" id="mod-control">Control</div>
+      <div class="modifier-badge" id="mod-alt">Alt</div>
+      <div class="modifier-badge" id="mod-meta">Meta</div>
+    </section>
+
+    <!-- Main Press & Release Display -->
+    <section class="display-card" id="display-card">
+      <div class="key-preview" id="key-preview">Press a key</div>
+      <div class="metadata">
+        <div class="meta-item">
+          <span class="label">event.key</span>
+          <span class="value" id="key-value">—</span>
+        </div>
+        <div class="meta-item">
+          <span class="label">event.code</span>
+          <span class="value" id="code-value">—</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Last 5 Keys History -->
+    <section class="history-section">
+      <h2>Recent Keys (Last 5)</h2>
+      <div class="history-strip" id="history-strip">
+        <span class="empty-history">No keys pressed yet</span>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

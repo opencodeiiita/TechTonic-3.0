@@ -1,0 +1,141 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    font-family: Arial, sans-serif;
+    color: white;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 650px;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #b8c7dc;
+    margin-bottom: 35px;
+}
+
+.keyboard-display {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.key-box {
+    flex: 1;
+    min-width: 0;
+    padding: 25px 10px;
+    background: rgba(0, 0, 0, 0.25);
+    border-radius: 12px;
+    border: 1px solid #526b88;
+}
+
+.label {
+    color: #8faacb;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.key-box h2 {
+    margin-top: 15px;
+    font-size: 23px;
+    overflow-wrap: anywhere;
+}
+
+h3 {
+    margin-bottom: 18px;
+}
+
+.modifiers {
+    margin-bottom: 35px;
+}
+
+.modifier-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.modifier {
+    padding: 12px 22px;
+    border-radius: 8px;
+    background: #34465e;
+    color: #c5d3e5;
+    transition: 0.2s;
+}
+
+.modifier.active {
+    background: #00c896;
+    color: #102b28;
+    transform: translateY(-3px);
+    box-shadow: 0 0 15px rgba(0, 200, 150, 0.5);
+}
+
+.history-section {
+    margin-bottom: 25px;
+}
+
+.history {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    min-height: 40px;
+}
+
+.history-key {
+    padding: 10px 16px;
+    background: #34465e;
+    border-radius: 8px;
+    border: 1px solid #526b88;
+}
+
+.empty {
+    color: #8faacb;
+}
+
+.hint {
+    color: #8faacb;
+    font-size: 13px;
+}
+
+@media (max-width: 500px) {
+    .container {
+        padding: 25px 15px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .keyboard-display {
+        gap: 10px;
+    }
+
+    .key-box h2 {
+        font-size: 18px;
+    }
+}

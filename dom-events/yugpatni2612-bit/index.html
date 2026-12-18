@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Keyboard Event Visualizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>Keyboard Event Visualizer</h1>
+      <p>Press any key to inspect <code>event.key</code>, <code>event.code</code>, and modifier states in real time.</p>
+    </header>
+
+    <section class="key-display" id="keyCard">
+      <div class="big-key" id="bigKey">Press a key</div>
+      <div class="meta-grid">
+        <div class="meta-box">
+          <span class="label">event.key</span>
+          <span class="value" id="eventKey">—</span>
+        </div>
+        <div class="meta-box">
+          <span class="label">event.code</span>
+          <span class="value" id="eventCode">—</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="modifiers">
+      <h2>Modifiers</h2>
+      <div class="mod-row">
+        <div class="mod-pill" data-mod="Shift">Shift</div>
+        <div class="mod-pill" data-mod="Control">Ctrl</div>
+        <div class="mod-pill" data-mod="Alt">Alt</div>
+        <div class="mod-pill" data-mod="Meta">Meta</div>
+      </div>
+    </section>
+
+    <section class="history">
+      <h2>Last 5 Keys</h2>
+      <div class="history-strip" id="historyStrip">
+        <span class="empty">No keys pressed yet</span>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

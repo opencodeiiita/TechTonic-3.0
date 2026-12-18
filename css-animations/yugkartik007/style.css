@@ -1,0 +1,134 @@
+/* WD-02 — Pure CSS kinetic loader: DNA helix wave
+ * Author: yugkartik007
+ * Two strands of glowing dots undulate in opposite phase,
+ * woven around a central axis. Zero JavaScript.
+ * Only transform / opacity animate — GPU friendly, 60fps.
+ */
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg-1: #070b1f;
+  --bg-2: #131a3d;
+  --strand-a: #4cc9f0;
+  --strand-b: #f72585;
+  --axis: rgba(148, 163, 216, 0.35);
+  --text: #aab4e8;
+  --beat: 2.4s;
+  --wave-gap: -0.14s;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(1200px 800px at 50% 40%, var(--bg-2), var(--bg-1) 70%);
+  font-family: "SF Mono", "Fira Code", ui-monospace, monospace;
+  overflow: hidden;
+}
+
+.scene {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 56px;
+}
+
+.helix {
+  position: relative;
+  width: 420px;
+  height: 190px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Faint central axis the two strands weave around */
+.axis {
+  position: absolute;
+  top: 50%;
+  left: 8%;
+  width: 84%;
+  height: 2px;
+  transform: translateY(-50%);
+  background: linear-gradient(90deg, transparent, var(--axis) 18%, var(--axis) 82%, transparent);
+}
+
+.strand {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 6px;
+}
+
+.dot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--strand-a);
+  box-shadow: 0 0 14px 2px color-mix(in srgb, var(--strand-a) 55%, transparent);
+  animation: helix var(--beat) cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+  animation-delay: calc(var(--i) * var(--wave-gap));
+}
+
+.strand-b .dot {
+  background: var(--strand-b);
+  box-shadow: 0 0 14px 2px color-mix(in srgb, var(--strand-b) 55%, transparent);
+  /* half a period behind strand-a → the crossing weave */
+  animation-delay: calc(var(--i) * var(--wave-gap) - (var(--beat) / 2));
+}
+
+@keyframes helix {
+  0% {
+    transform: translateY(-42px) scale(0.5);
+    opacity: 0.2;
+  }
+
+  50% {
+    transform: translateY(42px) scale(1.25);
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateY(-42px) scale(0.5);
+    opacity: 0.2;
+  }
+}
+
+.caption {
+  color: var(--text);
+  font-size: 14px;
+  letter-spacing: 0.55em;
+  text-indent: 0.55em; /* balance the tracking so text stays optically centered */
+  text-transform: uppercase;
+  animation: breathe 1.6s ease-in-out infinite;
+}
+
+@keyframes breathe {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+
+  50% {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dot,
+  .caption {
+    animation: none;
+    opacity: 0.9;
+  }
+}

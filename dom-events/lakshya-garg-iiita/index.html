@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Real-Time Keyboard Event Visualizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Keyboard Event Visualizer</h1>
+    <p class="subtitle">Press any key on your keyboard to inspect its event metadata</p>
+
+    <!-- Tactile Key Visual -->
+    <div id="key-visual" class="keycap">
+      <span id="key-symbol">Press a key</span>
+    </div>
+
+    <!-- Metadata Cards -->
+    <div class="meta-grid">
+      <div class="meta-card">
+        <span class="label">event.key</span>
+        <span id="event-key" class="value">—</span>
+      </div>
+      <div class="meta-card">
+        <span class="label">event.code</span>
+        <span id="event-code" class="value">—</span>
+      </div>
+    </div>
+
+    <!-- Modifier Keys -->
+    <div class="modifiers-section">
+      <span class="section-title">Modifier States</span>
+      <div class="modifiers">
+        <div id="mod-shift" class="mod-badge">Shift</div>
+        <div id="mod-ctrl" class="mod-badge">Control</div>
+        <div id="mod-alt" class="mod-badge">Alt</div>
+        <div id="mod-meta" class="mod-badge">Meta</div>
+      </div>
+    </div>
+
+    <!-- History Strip (Last 5 Keys) -->
+    <div class="history-section">
+      <span class="section-title">Recent Keys (Last 5)</span>
+      <div id="history-strip" class="history-strip">
+        <span class="empty-history">No keys pressed yet</span>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+

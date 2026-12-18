@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Keypress Inspector - NotAditya01</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="panel">
+    <header class="intro">
+      <h1>Keypress inspector</h1>
+      <p>Press any key and the browser will tell you what it saw.</p>
+    </header>
+
+    <section class="display" id="display">
+      <span class="glyph" id="glyph">?</span>
+      <span class="state" id="state">waiting</span>
+    </section>
+
+    <dl class="readout" aria-live="polite">
+      <div>
+        <dt>event.key</dt>
+        <dd id="key-value">-</dd>
+      </div>
+      <div>
+        <dt>event.code</dt>
+        <dd id="code-value">-</dd>
+      </div>
+      <div>
+        <dt>location</dt>
+        <dd id="location-value">-</dd>
+      </div>
+      <div>
+        <dt>repeats</dt>
+        <dd id="repeat-value">-</dd>
+      </div>
+    </dl>
+
+    <section>
+      <h2>Modifiers held</h2>
+      <ul class="mods" id="mods">
+        <li data-modifier="Shift">Shift</li>
+        <li data-modifier="Control">Ctrl</li>
+        <li data-modifier="Alt">Alt</li>
+        <li data-modifier="Meta">Meta</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Down right now</h2>
+      <p class="held" id="held"><span class="empty">nothing held</span></p>
+    </section>
+
+    <section>
+      <h2>Last 5 keys</h2>
+      <ol class="history" id="history">
+        <li><span class="slot-key">-</span><span class="slot-code"></span></li>
+        <li><span class="slot-key">-</span><span class="slot-code"></span></li>
+        <li><span class="slot-key">-</span><span class="slot-code"></span></li>
+        <li><span class="slot-key">-</span><span class="slot-code"></span></li>
+        <li><span class="slot-key">-</span><span class="slot-code"></span></li>
+      </ol>
+      <p class="note">Space and the arrow keys will not scroll the page while you test.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

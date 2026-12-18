@@ -1,0 +1,159 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at center, #111827 0%, #060913 100%);
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #e2e8f0;
+  overflow: hidden;
+}
+
+.stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.loader {
+  position: relative;
+  width: 140px;
+  height: 140px;
+  display: grid;
+  place-items: center;
+}
+
+.ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 3px solid transparent;
+  will-change: transform;
+}
+
+.ring-outer {
+  width: 140px;
+  height: 140px;
+  border-top-color: #38bdf8;
+  border-right-color: rgba(56, 189, 248, 0.25);
+  animation: spin-cw 2.2s cubic-bezier(0.65, 0.05, 0.36, 1) infinite;
+}
+
+.ring-middle {
+  width: 102px;
+  height: 102px;
+  border-bottom-color: #818cf8;
+  border-left-color: rgba(129, 140, 248, 0.25);
+  animation: spin-ccw 1.6s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+
+.ring-inner {
+  width: 66px;
+  height: 66px;
+  border-top-color: #34d399;
+  border-bottom-color: #34d399;
+  animation: spin-cw 1.1s linear infinite;
+}
+
+.core {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #38bdf8, #818cf8);
+  box-shadow: 0 0 22px rgba(56, 189, 248, 0.7);
+  animation: pulse-core 1.8s cubic-bezier(0.4, 0, 0.2, 1) infinite alternate;
+  will-change: transform, opacity;
+}
+
+.orbit-dot {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  will-change: transform;
+}
+
+.dot-1 {
+  background-color: #38bdf8;
+  box-shadow: 0 0 10px #38bdf8;
+  animation: orbit-outer 2.2s linear infinite;
+}
+
+.dot-2 {
+  background-color: #34d399;
+  box-shadow: 0 0 10px #34d399;
+  animation: orbit-inner 1.6s linear infinite reverse;
+}
+
+.label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  color: #94a3b8;
+  animation: fade-text 1.8s ease-in-out infinite alternate;
+  will-change: opacity;
+}
+
+@keyframes spin-cw {
+  from {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(180deg) scale(1.04);
+  }
+  to {
+    transform: rotate(360deg) scale(1);
+  }
+}
+
+@keyframes spin-ccw {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes pulse-core {
+  from {
+    transform: scale(0.82);
+    opacity: 0.75;
+  }
+  to {
+    transform: scale(1.18);
+    opacity: 1;
+  }
+}
+
+@keyframes orbit-outer {
+  from {
+    transform: rotate(0deg) translateX(70px) rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg) translateX(70px) rotate(-360deg);
+  }
+}
+
+@keyframes orbit-inner {
+  from {
+    transform: rotate(0deg) translateX(51px) rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg) translateX(51px) rotate(-360deg);
+  }
+}
+
+@keyframes fade-text {
+  from {
+    opacity: 0.45;
+  }
+  to {
+    opacity: 1;
+  }
+}

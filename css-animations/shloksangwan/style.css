@@ -1,0 +1,88 @@
+:root {
+  --paper: #f4f1ea;
+  --ink: #1d2321;
+  --clay: #c8553d;
+  --moss: #5b7f5a;
+  --size: 96px;
+  --dot: 16px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: system-ui, sans-serif;
+}
+
+.stage {
+  display: grid;
+  justify-items: center;
+  gap: 28px;
+}
+
+/* Four dots sit a quarter turn apart; the whole ring spins with an eased curve. */
+.loader {
+  position: relative;
+  width: var(--size);
+  height: var(--size);
+  animation: orbit 1.6s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+
+.dot {
+  position: absolute;
+  inset: 0;
+}
+
+.dot::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: calc(50% - var(--dot) / 2);
+  width: var(--dot);
+  height: var(--dot);
+  border-radius: 50%;
+  background: var(--clay);
+  animation: pulse 1.6s ease-in-out infinite;
+}
+
+.dot:nth-child(2) { transform: rotate(90deg); }
+.dot:nth-child(3) { transform: rotate(180deg); }
+.dot:nth-child(4) { transform: rotate(270deg); }
+
+.dot:nth-child(2)::before { animation-delay: -0.4s; background: var(--moss); }
+.dot:nth-child(3)::before { animation-delay: -0.8s; }
+.dot:nth-child(4)::before { animation-delay: -1.2s; background: var(--moss); }
+
+.caption {
+  font-size: 0.85rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  animation: fade 1.6s ease-in-out infinite;
+}
+
+@keyframes orbit {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(0.6); opacity: 0.5; }
+  50% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes fade {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loader, .dot::before, .caption {
+    animation-duration: 4s;
+  }
+}

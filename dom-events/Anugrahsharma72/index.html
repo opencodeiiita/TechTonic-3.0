@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Key Inspector</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="intro">
+      <h1>Key Inspector</h1>
+      <p>Press any key. Hold modifiers to see them light up.</p>
+    </header>
+
+    <section class="stage" aria-live="polite">
+      <div class="keycap-wrap">
+        <div id="bigKey" class="keycap" aria-hidden="true">
+          <span id="bigKeyLabel" class="keycap-label placeholder">?</span>
+        </div>
+      </div>
+
+      <dl class="readout">
+        <div class="field">
+          <dt>event.key</dt>
+          <dd id="outKey" class="empty">waiting…</dd>
+          <p class="hint">What the key <em>produces</em>. Changes with layout, Shift and Caps Lock.</p>
+        </div>
+        <div class="field">
+          <dt>event.code</dt>
+          <dd id="outCode" class="empty">waiting…</dd>
+          <p class="hint">Which physical key was hit. Stays the same on every layout.</p>
+        </div>
+        <div class="field small">
+          <dt>repeat</dt>
+          <dd id="outRepeat" class="empty">–</dd>
+        </div>
+        <div class="field small">
+          <dt>location</dt>
+          <dd id="outLocation" class="empty">–</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="mods" aria-label="Modifier keys">
+      <div class="mod" id="modShift"><span>Shift</span><small>event.shiftKey</small></div>
+      <div class="mod" id="modControl"><span>Ctrl</span><small>event.ctrlKey</small></div>
+      <div class="mod" id="modAlt"><span>Alt</span><small>event.altKey</small></div>
+      <div class="mod" id="modMeta"><span>Meta</span><small>event.metaKey</small></div>
+    </section>
+
+    <section class="history-section">
+      <h2>Last 5 keys</h2>
+      <ol id="history" class="history" aria-label="Key history">
+        <li class="history-empty">Nothing pressed yet</li>
+      </ol>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

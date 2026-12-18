@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keyboard Event Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Keyboard Event Visualizer</h1>
+        <p class="subtitle">Press any key to see its details</p>
+
+        <div class="keyboard-display">
+            <div class="key-box">
+                <span class="label">KEY</span>
+                <h2 id="key">Waiting...</h2>
+            </div>
+
+            <div class="key-box">
+                <span class="label">CODE</span>
+                <h2 id="code">Waiting...</h2>
+            </div>
+        </div>
+
+        <div class="modifiers">
+            <h3>Modifier Keys</h3>
+            <div class="modifier-list">
+                <div class="modifier" id="shift">Shift</div>
+                <div class="modifier" id="control">Ctrl</div>
+                <div class="modifier" id="alt">Alt</div>
+                <div class="modifier" id="meta">Meta</div>
+            </div>
+        </div>
+
+        <div class="history-section">
+            <h3>Recent Keys</h3>
+            <div id="history" class="history">
+                <span class="empty">No keys pressed yet</span>
+            </div>
+        </div>
+
+        <p class="hint">Start typing to explore your keyboard!</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

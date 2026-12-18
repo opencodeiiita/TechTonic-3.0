@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Keyboard Event Visualizer - UtkarshCodecom</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="board">
+    <header class="heading">
+      <h1>Key tester</h1>
+      <p id="hint">Press any key to begin</p>
+    </header>
+
+    <div class="keycap" id="keycap" aria-hidden="true">
+      <span class="keycap-label" id="keycap-label">?</span>
+    </div>
+
+    <dl class="readout" aria-live="polite">
+      <div class="field">
+        <dt>event.key</dt>
+        <dd id="key-value">-</dd>
+      </div>
+      <div class="field">
+        <dt>event.code</dt>
+        <dd id="code-value">-</dd>
+      </div>
+    </dl>
+
+    <section aria-labelledby="modifiers-title">
+      <h2 id="modifiers-title">Modifiers held</h2>
+      <ul class="modifiers">
+        <li class="modifier" data-modifier="Shift">Shift</li>
+        <li class="modifier" data-modifier="Control">Ctrl</li>
+        <li class="modifier" data-modifier="Alt">Alt</li>
+        <li class="modifier" data-modifier="Meta">Meta</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="history-title">
+      <h2 id="history-title">History (last 5, newest first)</h2>
+      <ol class="history" id="history"></ol>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
