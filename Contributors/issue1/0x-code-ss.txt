@@ -1,0 +1,23 @@
+**INTRODUCTION:**
+Name : Shivansh Singh
+GitHub username : 0x-code-ss
+Favoutie Game : Free Fire
+
+**Have you ever tried making a game before?**
+- I have tried making a basic snake game and the dino game nothing special!
+
+**What are you most excited to learn?**
+- Mostly the Game Mechanics and visuals
+
+I am a Fresher at IIIT - A IT branch , who is starting his journey in gamedev with this repo
+
+
+**Game Analysis : Free Fire**
+
+👀 Visual Magic: The headshot elimination notification and all the red numbers that appear are pretty satisfying
+
+🔊 Sound Goodies: I love the sound of guns firing especially how M1887 fires in 2 bullets
+
+🏃 Movement Matters: The movement is smooth with char special effects being cool
+
+🏆 Little Rewards: The victory Booyah screen is absolutely goated!
