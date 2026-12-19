@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Text-to-Speech Playground</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="studio">
+      <header class="studio__header">
+        <div>
+          <p class="studio__eyebrow">Web Speech API</p>
+          <h1>Voice Studio</h1>
+        </div>
+        <div class="status-pill" id="statusPill" data-state="idle">
+          <span class="status-pill__dot" aria-hidden="true"></span>
+          <span id="statusText">Ready</span>
+        </div>
+      </header>
+
+      <div class="unsupported-banner" id="unsupportedBanner" hidden>
+        Your browser does not support the Web Speech API (<code>window.speechSynthesis</code>).
+      </div>
+
+      <section class="card">
+        <div class="field-header">
+          <label for="textInput">Script</label>
+          <span class="char-count" id="charCount">0 chars</span>
+        </div>
+        <textarea
+          id="textInput"
+          rows="5"
+          placeholder="Type or paste something to hear it spoken aloud..."
+        >Welcome to the Voice Studio. Adjust the voice, pitch, and speaking rate below to customize how this sounds.</textarea>
+
+        <div class="presets" aria-label="Sample prompts">
+          <button type="button" class="preset-chip" data-sample="Welcome to the Voice Studio. Adjust the voice, pitch, and speaking rate below to customize how this sounds.">
+            Studio intro
+          </button>
+          <button type="button" class="preset-chip" data-sample="She sells seashells by the seashore, and the shells she sells are seashells I am sure.">
+            Tongue twister
+          </button>
+          <button type="button" class="preset-chip" data-sample="All systems nominal. Telemetry link established. Initiating countdown in three, two, one.">
+            Mission control
+          </button>
+        </div>
+      </section>
+
+      <section class="card controls-grid">
+        <div class="control control--full">
+          <label for="voiceSelect">Voice</label>
+          <select id="voiceSelect">
+            <option value="">Loading system voices...</option>
+          </select>
+        </div>
+
+        <div class="control">
+          <div class="field-header">
+            <label for="rateRange">Rate</label>
+            <output for="rateRange" id="rateValue">1.0x</output>
+          </div>
+          <input id="rateRange" type="range" min="0.5" max="2" step="0.1" value="1" />
+        </div>
+
+        <div class="control">
+          <div class="field-header">
+            <label for="pitchRange">Pitch</label>
+            <output for="pitchRange" id="pitchValue">1.0</output>
+          </div>
+          <input id="pitchRange" type="range" min="0.5" max="2" step="0.1" value="1" />
+        </div>
+
+        <div class="control control--full">
+          <div class="field-header">
+            <label for="volumeRange">Volume</label>
+            <output for="volumeRange" id="volumeValue">100%</output>
+          </div>
+          <input id="volumeRange" type="range" min="0" max="1" step="0.05" value="1" />
+        </div>
+      </section>
+
+      <footer class="actions">
+        <button type="button" class="btn btn--primary" id="speakBtn">Speak</button>
+        <button type="button" class="btn btn--secondary" id="pauseBtn" disabled>Pause</button>
+        <button type="button" class="btn btn--ghost" id="stopBtn" disabled>Stop</button>
+        <button type="button" class="btn btn--ghost" id="resetBtn">Reset</button>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
