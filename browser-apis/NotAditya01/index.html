@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Readback · Voice studio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Readback<span>.</span></h1>
+      <span class="tag">VOICE STUDIO</span>
+    </header>
+    <section aria-label="Text to speech">
+      <div class="monitor">
+        <div id="wave" aria-hidden="true"></div>
+        <div class="row"><strong id="status" role="status">Ready</strong><span id="count"></span></div>
+      </div>
+      <div class="panel">
+        <div class="row">
+          <label for="copy">Your text</label>
+          <button id="clear" type="button">Clear</button>
+        </div>
+        <textarea id="copy" maxlength="500" placeholder="Type or paste up to 500 characters…" spellcheck="true">The last train to Pune leaves at midnight. Take a window seat and listen to the rain.</textarea>
+        <label for="voice">Voice</label>
+        <select id="voice"><option value="">System default</option></select>
+        <div class="controls">
+          <div>
+            <label for="rate">Speed <output for="rate" id="speed"></output></label>
+            <input type="range" id="rate" min="0.5" max="2" step="0.1" value="1">
+          </div>
+          <div>
+            <label for="pitch">Pitch <output for="pitch" id="tone"></output></label>
+            <input type="range" id="pitch" min="0" max="2" step="0.1" value="1">
+          </div>
+        </div>
+        <div class="actions">
+          <button id="play" aria-keyshortcuts="Control+Enter Meta+Enter"><span aria-hidden="true">▶</span> Speak</button>
+          <button id="stop" disabled><span aria-hidden="true">■</span> Stop</button>
+        </div>
+      </div>
+    </section>
+    <footer>Ctrl / ⌘ + Enter to speak · Esc to stop</footer>
+  </main>
+</body>
+</html>
