@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Key Monitor</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+<main>
+<h1>Key Monitor</h1>
+<p>Press a key to inspect its keyboard event.</p>
+<section class="readout" aria-live="polite">
+<div><small>Key</small><strong id="key">—</strong></div>
+<div><small>Code</small><strong id="code">—</strong></div>
+</section>
+<section><h2>Modifiers</h2>
+<div class="modifiers">
+<span data-mod="shiftKey">Shift</span><span data-mod="ctrlKey">Ctrl</span><span data-mod="altKey">Alt</span><span data-mod="metaKey">Meta</span>
+</div></section>
+<section><h2>Recent keys</h2><ol id="history"></ol></section>
+</main>
+</body>
+</html>
