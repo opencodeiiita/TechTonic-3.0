@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voice Playground</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+<main>
+<h1>Voice Playground</h1>
+<p>Listen to your text with a voice from your device.</p>
+<form>
+<label for="text">Text to read</label>
+<textarea id="text" rows="5" maxlength="1000" required>Hello! Try a different voice or slow down the playback.</textarea>
+<label for="voice">Voice</label>
+<select id="voice"><option value="">System default</option></select>
+<div class="settings">
+<div><label for="rate">Rate <output id="rate-value" for="rate">1×</output></label><input id="rate" type="range" min=".5" max="2" step=".1" value="1"></div>
+<div><label for="pitch">Pitch <output id="pitch-value" for="pitch">1</output></label><input id="pitch" type="range" min=".5" max="2" step=".1" value="1"></div>
+</div>
+<button id="speak">Speak</button>
+<button id="stop" type="button" disabled>Stop</button>
+<p id="status" role="status"></p>
+</form>
+</main>
+</body>
+</html>
