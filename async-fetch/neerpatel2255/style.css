@@ -1,0 +1,163 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: #f1f5f9;
+}
+
+.container {
+    width: 100%;
+    max-width: 520px;
+}
+
+h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.container > p {
+    color: #94a3b8;
+}
+
+form {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 10px;
+    margin-top: 24px;
+}
+
+label {
+    grid-column: 1 / -1;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    min-width: 0;
+    background: #1e293b;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    padding: 12px;
+    color: white;
+    font-size: 16px;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+input:focus-visible,
+button:focus-visible,
+a:focus-visible {
+    outline: 2px solid #60a5fa;
+    outline-offset: 3px;
+}
+
+#status {
+    min-height: 24px;
+    margin: 16px 0;
+}
+
+#status.error {
+    color: #fca5a5;
+}
+
+.profile {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 16px;
+    padding: 30px;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.profile[hidden] {
+    display: none;
+}
+
+#avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+#name {
+    margin-bottom: 4px;
+}
+
+#login,
+#bio {
+    color: #94a3b8;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin: 24px 0;
+}
+
+.stats > div {
+    padding: 16px;
+    border-radius: 10px;
+    background: #0f172a;
+}
+
+.stats strong,
+.stats span {
+    display: block;
+}
+
+.stats strong {
+    font-size: 24px;
+    margin-bottom: 6px;
+}
+
+.stats span {
+    font-size: 14px;
+    color: #94a3b8;
+}
+
+#profile-link {
+    color: #93c5fd;
+    text-underline-offset: 4px;
+}
+
+@media (max-width: 400px) {
+    form {
+        grid-template-columns: 1fr;
+    }
+
+    .profile {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}
