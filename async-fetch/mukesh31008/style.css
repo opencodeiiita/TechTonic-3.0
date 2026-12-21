@@ -1,0 +1,209 @@
+
+/* ---------- Global Styles ---------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #0d1117;
+    color: #e6edf3;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 24px;
+}
+
+/* ---------- Main Container ---------- */
+
+.container {
+    width: 100%;
+    max-width: 480px;
+    background: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 16px;
+    padding: 32px;
+}
+
+/* ---------- Header ---------- */
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.header p {
+    color: #8b949e;
+    font-size: 14px;
+}
+
+/* ---------- Search Form ---------- */
+
+#search-form label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #30363d;
+    border-radius: 8px;
+    background: #0d1117;
+    color: #e6edf3;
+    font-size: 14px;
+    outline: none;
+}
+
+.search-box input:focus {
+    border-color: #58a6ff;
+}
+
+.search-box button {
+    padding: 12px 18px;
+    background: #238636;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.search-box button:hover {
+    background: #2ea043;
+}
+
+.search-box button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* ---------- Loading and Error ---------- */
+
+#loading {
+    text-align: center;
+    margin-top: 24px;
+    color: #58a6ff;
+}
+
+#error-message {
+    margin-top: 20px;
+    padding: 12px;
+    border-radius: 8px;
+    background: #3d171c;
+    color: #ff7b72;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* ---------- Profile Card ---------- */
+
+#profile-card {
+    margin-top: 28px;
+    padding: 24px;
+    border: 1px solid #30363d;
+    border-radius: 12px;
+    text-align: center;
+}
+
+#avatar {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #30363d;
+    margin-bottom: 16px;
+}
+
+#name {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+#bio {
+    color: #8b949e;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+/* ---------- Profile Statistics ---------- */
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 24px;
+}
+
+.stats div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.stats strong {
+    font-size: 22px;
+    color: #58a6ff;
+}
+
+.stats span {
+    font-size: 12px;
+    color: #8b949e;
+}
+
+/* ---------- GitHub Profile Link ---------- */
+
+#profile-link {
+    display: inline-block;
+    padding: 11px 18px;
+    background: #21262d;
+    color: #58a6ff;
+    text-decoration: none;
+    border: 1px solid #30363d;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+#profile-link:hover {
+    background: #30363d;
+}
+
+/* ---------- Responsive Design ---------- */
+
+@media (max-width: 480px) {
+    .container {
+        padding: 22px;
+    }
+
+    .header h1 {
+        font-size: 22px;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .search-box button {
+        width: 100%;
+    }
+}
