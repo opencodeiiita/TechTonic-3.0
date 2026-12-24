@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quick Notes</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+  <main>
+    <header class="top">
+      <h1>Quick Notes</h1>
+      <button id="theme-toggle" class="ghost" type="button" aria-pressed="false">Dark mode</button>
+    </header>
+
+    <form id="note-form" novalidate>
+      <label for="note-text">New note</label>
+      <textarea id="note-text" maxlength="200" rows="3" placeholder="Write something..."></textarea>
+
+      <fieldset>
+        <legend>Colour tag</legend>
+        <label class="swatch yellow"><input type="radio" name="color" value="yellow" checked><span>Yellow</span></label>
+        <label class="swatch pink"><input type="radio" name="color" value="pink"><span>Pink</span></label>
+        <label class="swatch blue"><input type="radio" name="color" value="blue"><span>Blue</span></label>
+        <label class="swatch green"><input type="radio" name="color" value="green"><span>Green</span></label>
+      </fieldset>
+
+      <div class="row">
+        <button type="submit">Add note</button>
+        <p id="form-error" role="alert" hidden></p>
+      </div>
+    </form>
+
+    <p id="empty" hidden>No notes yet. Add one above.</p>
+    <ul id="notes"></ul>
+  </main>
+</body>
+</html>
