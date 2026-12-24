@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quick Notes</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+  <main class="workspace">
+    <header class="topbar">
+      <div>
+        <h1>Quick Notes<span class="accent">.</span></h1>
+        <p class="subtitle">A little space for everything on your mind.</p>
+      </div>
+      <button id="theme-toggle" class="theme-toggle" type="button" role="switch" aria-label="Dark mode" aria-checked="false">
+        <span class="theme-label theme-light" aria-hidden="true">Light</span>
+        <span class="theme-track" aria-hidden="true">
+          <span class="theme-thumb">
+            <span class="theme-sun">☀︎</span>
+            <span class="theme-moon"></span>
+          </span>
+        </span>
+        <span class="theme-label theme-dark" aria-hidden="true">Dark</span>
+      </button>
+    </header>
+    <section class="composer" aria-labelledby="compose-heading">
+      <h2 id="compose-heading">New note</h2>
+      <form id="note-form" novalidate>
+        <label for="note-text" class="field-label">Note</label>
+        <textarea id="note-text" name="note" rows="4" placeholder="Something worth remembering…" maxlength="2000" aria-describedby="form-error" required></textarea>
+        <p id="form-error" class="error" role="alert" hidden>Please write something before adding a note.</p>
+        <div class="form-controls">
+          <fieldset>
+            <legend>Color tag</legend>
+            <div class="swatches">
+              <label class="swatch"><input type="radio" name="color" value="sand" checked><span class="dot sand"></span><span>Sand</span></label>
+              <label class="swatch"><input type="radio" name="color" value="sage"><span class="dot sage"></span><span>Sage</span></label>
+              <label class="swatch"><input type="radio" name="color" value="sky"><span class="dot sky"></span><span>Sky</span></label>
+              <label class="swatch"><input type="radio" name="color" value="rose"><span class="dot rose"></span><span>Rose</span></label>
+            </div>
+          </fieldset>
+          <button class="primary-button" type="submit">+ Add note</button>
+        </div>
+      </form>
+      <p id="storage-warning" class="warning" role="status" hidden>Browser storage is unavailable. Changes may not survive a refresh.</p>
+    </section>
+    <section class="board" aria-labelledby="board-heading">
+      <div class="board-heading">
+        <h2 id="board-heading">Your notes</h2>
+        <p id="note-count" aria-live="polite">0 notes</p>
+      </div>
+      <p id="empty-state" class="empty-state">Nothing on the board yet. Add a note above to get started.</p>
+      <ul id="notes-list" class="notes-list" aria-label="Saved notes"></ul>
+    </section>
+  </main>
+</body>
+</html>
