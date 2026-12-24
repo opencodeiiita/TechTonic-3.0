@@ -1,0 +1,18 @@
+BURGER - UtkarshCodecom
+
+1. Approach
+It was built from the bottom up: bottom bun, patty, cheese, lettuce, top bun, then seeds. Colours and the table came next, followed by the light and camera.
+
+2. Techniques
+- The bottom bun and patty are cylinders. I enlarged them, changed their dimensions and smoothed them.
+- The cheese was a grid with its corner vertices pulled down, plus a Solidify modifier.
+- The lettuce was a disc mesh with wavy edges made using sine waves, plus Solidify.
+
+3. Materials
+Normal materials. I changed dimensions, scale and roughness only.
+
+4. Details
+I added the small seeds (I don't know what they are called) and good colouring.
+
+5. Challenges
+The main challenge was making the lettuce and the cheese.
