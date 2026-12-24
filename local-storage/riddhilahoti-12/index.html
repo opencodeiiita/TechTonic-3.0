@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="MINDSPACE — A minimalist, persistent quick-notes and theme board." />
+  <title>MINDSPACE — Your thoughts, beautifully organized.</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23f5d66b'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%231c1917'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">
+            <span class="brand-mark-dot"></span>
+          </div>
+          <div class="brand-text">
+            <span class="brand-name">MINDSPACE</span>
+            <span class="brand-tagline">Your thoughts, beautifully organized.</span>
+          </div>
+        </div>
+
+        <div class="header-actions">
+          <span class="note-count" id="note-count" aria-live="polite">0 notes</span>
+          <button
+            type="button"
+            class="theme-toggle"
+            id="theme-toggle"
+            aria-pressed="false"
+            aria-label="Switch to dark theme"
+          >
+            <span class="theme-icon theme-icon--sun" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="4"></circle>
+                <path d="M12 2v2"></path>
+                <path d="M12 20v2"></path>
+                <path d="m4.93 4.93 1.41 1.41"></path>
+                <path d="m17.66 17.66 1.41 1.41"></path>
+                <path d="M2 12h2"></path>
+                <path d="M20 12h2"></path>
+                <path d="m6.34 17.66-1.41 1.41"></path>
+                <path d="m19.07 4.93-1.41 1.41"></path>
+              </svg>
+            </span>
+            <span class="theme-icon theme-icon--moon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+              </svg>
+            </span>
+            <span class="theme-label" id="theme-label">Light</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <section class="intro" aria-labelledby="workspace-heading">
+        <h1 class="intro-title" id="workspace-heading">Your thoughts, in one place.</h1>
+        <p class="intro-subtitle">
+          A calm scratchpad for quick ideas, reminders, and fragments—saved automatically in your browser.
+        </p>
+      </section>
+
+      <section class="composer-section" aria-label="Create a new note">
+        <form class="composer-card" id="note-form" novalidate>
+          <div class="composer-field">
+            <label class="visually-hidden" for="note-input">Note content</label>
+            <textarea
+              id="note-input"
+              class="composer-textarea"
+              rows="3"
+              placeholder="Write a thought, task, or reminder..."
+              aria-describedby="composer-hint composer-error"
+            ></textarea>
+          </div>
+
+          <p class="composer-error" id="composer-error" role="alert" aria-live="polite" hidden></p>
+
+          <div class="composer-footer">
+            <fieldset class="color-picker">
+              <legend class="visually-hidden">Choose note color</legend>
+              <div class="color-options" id="color-options">
+                <label class="color-chip">
+                  <input type="radio" name="note-color" value="butter" checked />
+                  <span class="color-chip-ui">
+                    <span class="color-swatch color-swatch--butter" aria-hidden="true"></span>
+                    <span class="color-name">Butter</span>
+                  </span>
+                </label>
+
+                <label class="color-chip">
+                  <input type="radio" name="note-color" value="lavender" />
+                  <span class="color-chip-ui">
+                    <span class="color-swatch color-swatch--lavender" aria-hidden="true"></span>
+                    <span class="color-name">Lavender</span>
+                  </span>
+                </label>
+
+                <label class="color-chip">
+                  <input type="radio" name="note-color" value="mint" />
+                  <span class="color-chip-ui">
+                    <span class="color-swatch color-swatch--mint" aria-hidden="true"></span>
+                    <span class="color-name">Mint</span>
+                  </span>
+                </label>
+
+                <label class="color-chip">
+                  <input type="radio" name="note-color" value="peach" />
+                  <span class="color-chip-ui">
+                    <span class="color-swatch color-swatch--peach" aria-hidden="true"></span>
+                    <span class="color-name">Peach</span>
+                  </span>
+                </label>
+
+                <label class="color-chip">
+                  <input type="radio" name="note-color" value="sky" />
+                  <span class="color-chip-ui">
+                    <span class="color-swatch color-swatch--sky" aria-hidden="true"></span>
+                    <span class="color-name">Sky</span>
+                  </span>
+                </label>
+
+                <label class="color-chip">
+                  <input type="radio" name="note-color" value="rose" />
+                  <span class="color-chip-ui">
+                    <span class="color-swatch color-swatch--rose" aria-hidden="true"></span>
+                    <span class="color-name">Rose</span>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="composer-submit-group">
+              <span class="composer-hint" id="composer-hint">Ctrl + Enter to save</span>
+              <button type="submit" class="btn-add" id="add-note-btn">Add Note</button>
+            </div>
+          </div>
+        </form>
+      </section>
+
+      <section class="board-section" aria-label="Saved notes">
+        <div class="empty-state" id="empty-state">
+          <div class="empty-illustration" aria-hidden="true">
+            <span class="empty-card empty-card--back"></span>
+            <span class="empty-card empty-card--front">
+              <span class="empty-line empty-line--wide"></span>
+              <span class="empty-line empty-line--short"></span>
+            </span>
+          </div>
+          <h2 class="empty-title">A quiet desk awaits</h2>
+          <p class="empty-text">
+            Pick a color above and jot down your first note. Everything stays right here when you return.
+          </p>
+        </div>
+
+        <div class="notes-grid" id="notes-grid" aria-live="polite" hidden></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p class="footer-note">Stored locally in your browser · No account required</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
