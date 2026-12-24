@@ -1,0 +1,11 @@
+I saw a table in my room and decided to model it, because it's a simple shape.
+
+I started with a cube and made it flat for the top. Then I added four thin cubes as the legs and joined everything together.
+
+UV mapping means opening a 3D object flat, like a cardboard box, so a picture can be put on it.
+
+I put the seams on the back edges of the legs and around the sides of the top, where they are hard to notice.
+
+At first, the leg pieces were not placed properly in the UV layout, so I fixed that. Then I checked it with a checker pattern, and the squares looked even.
+
+I learned that you can make real objects from simple cubes, and that seams should go where people won't see them.
