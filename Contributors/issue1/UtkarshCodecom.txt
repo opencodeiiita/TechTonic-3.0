@@ -1,0 +1,58 @@
+# My Introduction
+
+**Name:** Utkarsh Kumar
+
+**Favourite Games:** BGMI and Valorant. I play only these games.
+
+**Have I tried making games before?**
+Yes, I tried making games, like a 2D platformer in Unity.
+
+**What am I excited to learn?**
+Mainly the scripting part, connecting animations and motions, and giving actual logic to a game.
+
+**Fun Fact:**
+I was doing game dev since 2022-23, when there was no AI and no resources, but I realised I alone can't build a very good game, that's why I left it.
+
+# Game Juice Analysis: BGMI
+
+BGMI is a battle royale game. You have to kill all other players to win.
+
+## 1. Win screen
+
+**What happens:**
+A text-type image appears with the winning sound of the game. When you die, the audio is different.
+
+**Why it feels satisfying:**
+I won the match by defeating all 100 players, and my team was the last one standing.
+
+## 2. Opening a crate
+
+**What happens:**
+There is glow, colour, animation and sound, all of it.
+
+**Why it feels satisfying:**
+It feels exciting because you can get rare items also.
+
+## 3. Hitting an enemy
+
+**What happens:**
+Hitting an enemy makes a sound and the marker also changes. For a headshot, both the sound and the marker change.
+
+**Why it feels satisfying:**
+It tells me my shot landed. The headshot feels more powerful.
+
+## 4. Moving in the lobby
+
+**What happens:**
+Just roaming around before starting the match.
+
+**Why it feels satisfying:**
+It feels smooth.
+
+## 5. Spectating my teammates' gameplay
+
+**What happens:**
+I start seeing my teammates' gameplay in spectator mode. The camera switches to their point of view. I can see what they see and hear what they hear.
+
+**Why it feels satisfying:**
+I can still help my team by calling out enemies, even though I'm dead.
