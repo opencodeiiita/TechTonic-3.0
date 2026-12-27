@@ -1,0 +1,24 @@
+**INTRODUCTION:**
+Name : Shivansh Singh
+GitHub username : 0x-code-ss
+Favoutie Game : Free Fire
+
+**Have you ever tried making a game before?**
+- I have tried making a basic snake game and the dino game nothing special!
+
+**What are you most excited to learn?**
+- Mostly the Game Mechanics and visuals
+
+I am a Fresher at IIIT - A IT branch , who is starting his journey in gamedev with this repo
+
+**Game Analysis: Free Fire**
+
+👀 Visual Magic: The headshot elimination notification and all the red damage numbers popping up are super satisfying. Unlike normal white or yellow body-shot numbers, hitting a headshot bursts out bold red numbers right above the enemy, followed by the crisp red skull/elimination icon flashing on the screen. It feels so good because your brain immediately spots the contrast—it's pure visual hype that tells you your aim and drag-shot technique actually paid off!
+
+🔊 Sound Goodies: I love the sound of the guns firing, especially the M1887 shotgun firing its 2 quick, heavy bullets. The punchy, echoing boom-boom of the double-barrel followed by the fast reload click has so much weight to it. Paired with that crisp ding/crack sound when a shot lands on an enemy's head, the audio gives every close-range fight an intense adrenaline rush that makes rushing squads feel awesome.
+
+🏃 Movement Matters: The movement feels really smooth and fast-paced, especially with the character animations and special effects when using active skills. Sliding into cover, pulling off quick jumps, and switching weapons while sprinting feels super responsive with zero clunky delay. On top of that, activating a character skill triggers cool glowing auras and trail effects around your character, making every clutch play look stylish and feel effortless.
+
+💥 Instant Feedback: The way the game reacts the millisecond you press a button makes combat feel snappy and alive. Whether it's the hit-marker flashing the exact moment a bullet connects, the controller/screen subtly reacting when you knock someone down, or a Gloo Wall snapping up instantly in front of you right as you tap it, there is zero guessing. That immediate reaction lets you trust your reflexes during chaotic final-zone fights.
+
+🏆 Little Rewards: The victory BOOYAH! screen is absolutely goated! After surviving a sweaty match and winning the last fight, the camera zooms in/pans dramatically, the giant golden "BOOYAH!" banner slams onto the screen, celebratory sounds kick in, and you get to show off your character emote with your squad. It gives a massive payoff for all the tension you felt during the match and makes you immediately want to hit "Play Again."
