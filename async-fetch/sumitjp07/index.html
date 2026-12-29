@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GitHub Profile Card</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <h1>GitHub Profile Card</h1>
+    <p class="subtitle">Type a GitHub username to see their public profile.</p>
+
+    <form id="search-form" class="search">
+      <input id="username" type="text" placeholder="e.g. sumitjp07" autocomplete="off" />
+      <button type="submit">Search</button>
+    </form>
+
+    <p id="status" class="status" role="status"></p>
+
+    <section id="card" class="card hidden">
+      <img id="avatar" class="avatar" alt="GitHub avatar" />
+      <h2 id="name"></h2>
+      <p id="login" class="login"></p>
+      <p id="bio" class="bio"></p>
+
+      <div class="stats">
+        <div>
+          <strong id="repos">0</strong>
+          <span>Public repos</span>
+        </div>
+        <div>
+          <strong id="followers">0</strong>
+          <span>Followers</span>
+        </div>
+        <div>
+          <strong id="following">0</strong>
+          <span>Following</span>
+        </div>
+      </div>
+
+      <a id="profile-link" class="profile-link" href="#" target="_blank" rel="noopener noreferrer">
+        View GitHub profile
+      </a>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
